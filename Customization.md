@@ -15,7 +15,7 @@ Cash | `COLOR=$WHITE Default=$GREEN` | ![Cash](https://github.com/SxC97/Yabai-Sp
 Vaporwave | `COLOR=$MAGENTA Default=$WHITE` | ![Vapor](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Colors/Vapor.png)
 Outrun | `COLOR=$YELLOW Default=$MAGENTA` | ![Outrun](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Colors/Outrun.png)
 Ikea | `COLOR=$YELLOW Default=$BLUE` | ![Ikea](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Colors/Ikea.png)
-Mirrors Edge | `COLOR=$RED Default=$WHITE` | ![Mirror](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Colors/Mirror.png)
+Mirror's Edge | `COLOR=$RED Default=$WHITE` | ![Mirror](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Colors/Mirror.png)
 Mono | `COLOR=$WHITE Default=$BLACK` | ![Mono](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Colors/Mono.png)
 
 ### Separators
