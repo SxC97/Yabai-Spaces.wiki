@@ -11,7 +11,7 @@ yabai -m signal --add event=display_moved action="open 'bitbar://refreshPlugin?n
 ```
 This adds rules that refresh the yabai plugin whenever the space is changed, display is added, removed, changed, or moved.
 
-1. open the .skhdrc file and append the following to the `create desktop, move window and follow focus`, `create desktop and follow focus`, `destroy desktop`, `fast focus desktop`, `send window to desktop and follow focus`, `send window to monitor and follow focus`, `Move space left`, `Move space right`, and `focus monitor` hotkeys. 
+2. open the .skhdrc file and append the following to the `create desktop, move window and follow focus`, `create desktop and follow focus`, `destroy desktop`, `fast focus desktop`, `send window to desktop and follow focus`, `send window to monitor and follow focus`, `Move space left`, `Move space right`, and `focus monitor` hotkeys. 
 See [example .skhdrc file](https://github.com/SxC97/Yabai-Spaces/blob/master/Example%20Files/skhdrc) if you are confused.
 
 ` && open 'bitbar://refreshPlugin?name=yabai.1d.sh'`
