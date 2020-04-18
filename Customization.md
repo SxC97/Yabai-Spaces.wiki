@@ -31,7 +31,7 @@ Jason | `LEFT='[ ' DIV=' : ' RIGHT=' ]' SELECTLEFT='{' SELECTRIGHT='}'` | ![Jaso
 Writer | `LEFT='\( ' DIV=' \" ' RIGHT=' \)' SELECTLEFT='\*' SELECTRIGHT='\*'` | ![Writer](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Separators/Writer.png)
 Mathematics | `LEFT='≺ ' DIV=' ∿ ' RIGHT=' ≻' SELECTLEFT='⟦' SELECTRIGHT='⟧'` | ![Math](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Separators/Math.png)
 Menacing | `LEFT='「 ' DIV=' ° ' RIGHT=' 」' SELECTLEFT='「' SELECTRIGHT='」'` | ![Menacing](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Separators/Menacing.png)
-Peacefull | `LEFT='☛ ' DIV=' ✦ ' RIGHT=' ☚' SELECTLEFT='~' SELECTRIGHT='~'` | ![Peace](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Separators/Peace.png)
+Peaceful | `LEFT='☛ ' DIV=' ✦ ' RIGHT=' ☚' SELECTLEFT='~' SELECTRIGHT='~'` | ![Peace](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Separators/Peace.png)
 
 ### Space Indicators
 This plugin supports different dividers to go between spaces. 
