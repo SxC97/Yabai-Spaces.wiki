@@ -8,22 +8,4 @@
 1. Set COLOR and DEFAULT
 1. Set bookend icons, dividor icons, and selected icons.
 1. Set font and size
-1. Set Spaces to arabic numerals, written numbers, roman numbers, emojis, or unicode icons.## Yabai and SHKD Integration
-
-1. open the .yabairc file and add the following at the bottom. See example .yabairc file linked above if you are confused.
-
-```
-yabai -m signal --add event=space_changed action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_added action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_removed action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_changed action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_moved action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-```
-This adds rules that refresh the yabai plugin whenever the space is changed, display is added, removed, changed, or moved.
-
-1. open the .skhdrc file and append the following to the `create desktop, move window and follow focus`, `create desktop and follow focus`, `destroy desktop`, `fast focus desktop`, `send window to desktop and follow focus`, `send window to monitor and follow focus`, `Move space left`, `Move space right`, and `focus monitor` hotkeys. 
-See example .skhdrc file linked above if you are confused.
-
-` && open 'bitbar://refreshPlugin?name=yabai.1d.sh'`
-
-This refreshes the plugin whenever you enter the shortcut for creating, destroying, moving, or focusing spaces. If you changed the file name to update more often, that needs to be reflected here.
+1. Set Spaces to arabic numerals, written numbers, roman numbers, emojis, or unicode icons.
