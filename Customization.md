@@ -33,7 +33,7 @@ Mathematics | `LEFT='≺ ' DIV=' ∿ ' RIGHT=' ≻' SELECTLEFT='⟦' SELECTRIGHT
 Menacing | `LEFT='「 ' DIV=' ° ' RIGHT=' 」' SELECTLEFT='「' SELECTRIGHT='」'` | ![Menacing](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Separators/Menacing.png)
 Peacefull | `LEFT='☛ ' DIV=' ✦ ' RIGHT=' ☚' SELECTLEFT='~' SELECTRIGHT='~'` | ![Peace](https://github.com/SxC97/Yabai-Spaces/blob/master/Images/Separators/Peace.png)
 
-### Space Indicators)
+### Space Indicators
 This plugin supports different dividors to go between spaces. 
 
 Here are some example configurations to get you started.
