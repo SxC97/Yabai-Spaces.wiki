@@ -13,7 +13,7 @@ This adds rules that refresh the yabai plugin whenever the space is changed, dis
 
 2. open the .skhdrc file and append 
 
-` && open 'bitbar://refreshPlugin?name=yabai.1d.sh'`
+` && open -gj 'bitbar://refreshPlugin?name=yabai.1d.sh'`
 
 to the 
 
