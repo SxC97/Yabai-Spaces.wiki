@@ -3,11 +3,11 @@
 1. open the .yabairc file and add the following at the bottom. See [example .yabairc file](https://github.com/SxC97/Yabai-Spaces/blob/master/Example%20Files/yabairc) if you are confused.
 
 ```
-yabai -m signal --add event=space_changed action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_added action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_removed action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_changed action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
-yabai -m signal --add event=display_moved action="open 'bitbar://refreshPlugin?name=yabai.1d.sh'"
+yabai -m signal --add event=space_changed action="open -gj 'bitbar://refreshPlugin?name=yabai.1d.sh'"
+yabai -m signal --add event=display_added action="open -gj 'bitbar://refreshPlugin?name=yabai.1d.sh'"
+yabai -m signal --add event=display_removed action="open -gj 'bitbar://refreshPlugin?name=yabai.1d.sh'"
+yabai -m signal --add event=display_changed action="open -gj 'bitbar://refreshPlugin?name=yabai.1d.sh'"
+yabai -m signal --add event=display_moved action="open -gj 'bitbar://refreshPlugin?name=yabai.1d.sh'"
 ```
 This adds rules that refresh the yabai plugin whenever the space is changed, display is added, removed, changed, or moved.
 
